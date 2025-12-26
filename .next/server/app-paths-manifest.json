@@ -2,6 +2,5 @@
   "/_not-found/page": "app/_not-found/page.js",
   "/(app)/learning/[category]/[day]/page": "app/(app)/learning/[category]/[day]/page.js",
   "/page": "app/page.js",
-  "/api/content/[category]/[day]/route": "app/api/content/[category]/[day]/route.js",
-  "/(app)/personal-library/page": "app/(app)/personal-library/page.js"
+  "/api/content-save/route": "app/api/content-save/route.js"
 }

@@ -1,9 +1,16 @@
 node_modules/
 dist/
 build/
+.next/
+out/
+.turbo/
+.cache/
 .env
 .env.local
+.env*.local
 *.log
+npm-debug.log*
+yarn-error.log*
 .DS_Store
 coverage/
 *.pem
