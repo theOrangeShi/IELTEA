@@ -1,5 +1,6 @@
-# IELTEA - 雅思学习平台
+GitHub mirror for code review and project showcase (primary development on GitLab).
 
+# IELTEA - 雅思学习平台
 基于荣誉证书配色主题的现代化雅思学习平台，支持听力、阅读、写作、口语四大模块的系统化学习。
 
 ## 功能特性
@@ -179,3 +180,9 @@ MIT License
 
 如有问题，请联系项目维护者。
 
+
+## Development Workflow
+
+- Primary development, CI, and experiments are conducted on GitLab.
+- This GitHub repository serves as a **stable, review-oriented mirror**.
+- Releases in this repository correspond to validated internal milestones.
